@@ -20,7 +20,7 @@ authors:
     active: false
     role: lead
 version:
-  release: 6.0.0-RC3
+  release: 6.0.0-RC4
   api: 6.0.0alpha1
 state:
   release: RC
@@ -63,7 +63,7 @@ vendor: horde
 keywords: null
 ci-platform:
   '8.1':
-    - php: '>=7.2'
+    - php: ^8.1
     - composer-plugin-api: ^2.2.0
     - ext-ctype
     - ext-dom
@@ -81,7 +81,7 @@ ci-platform:
     - ext-spl
     - ext-xml
   '8.2':
-    - php: '>=7.2'
+    - php: ^8.2
     - composer-plugin-api: ^2.2.0
     - ext-ctype
     - ext-dom
@@ -99,7 +99,7 @@ ci-platform:
     - ext-spl
     - ext-xml
   '8.3':
-    - php: '>=7.2'
+    - php: ^8.3
     - composer-plugin-api: ^2.2.0
     - ext-ctype
     - ext-dom
@@ -117,7 +117,7 @@ ci-platform:
     - ext-spl
     - ext-xml
   '8.4':
-    - php: '>=7.2'
+    - php: ^8.4
     - composer-plugin-api: ^2.2.0
     - ext-ctype
     - ext-dom
@@ -135,7 +135,7 @@ ci-platform:
     - ext-spl
     - ext-xml
   '8.5':
-    - php: '>=7.2'
+    - php: ^8.5
     - composer-plugin-api: ^2.2.0
     - ext-ctype
     - ext-dom
@@ -153,7 +153,7 @@ ci-platform:
     - ext-spl
     - ext-xml
   '8.6':
-    - php: '>=7.2'
+    - php: ^8.6
     - composer-plugin-api: ^2.2.0
     - ext-ctype
     - ext-dom

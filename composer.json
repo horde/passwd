@@ -16,7 +16,7 @@
             "role": "lead"
         }
     ],
-    "time": "2026-06-30",
+    "time": "2026-12-04",
     "repositories": [],
     "require": {
         "horde/horde-installer-plugin": "dev-FRAMEWORK_6_0 || ^3 || ^2",
@@ -30,9 +30,7 @@
         "horde/view": "^3 || dev-FRAMEWORK_6_0",
         "ext-gettext": "*"
     },
-    "require-dev": {
-        "horde/test": "^3.0@dev"
-    },
+    "require-dev": {},
     "suggest": {
         "horde/db": "^3 || dev-FRAMEWORK_6_0",
         "horde/http": "^3 || dev-FRAMEWORK_6_0",
@@ -60,11 +58,5 @@
         "allow-plugins": {
             "horde/horde-installer-plugin": true
         }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-FRAMEWORK_6_0": "6.x-dev"
-        }
-    },
-    "minimum-stability": "dev"
+    }
 }
