@@ -46,7 +46,7 @@
             "lib/"
         ],
         "psr-4": {
-            "Horde\\Passwd\\": "/src"
+            "Horde\\Passwd\\": "src/"
         }
     },
     "autoload-dev": {

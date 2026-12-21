@@ -58,7 +58,7 @@ autoload:
   classmap:
     - lib/
   psr-4:
-    Horde\Passwd\: /src
+    Horde\Passwd\: src/
 vendor: horde
 keywords: null
 ci-platform:
