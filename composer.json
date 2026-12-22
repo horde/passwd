@@ -23,7 +23,7 @@
         "php": "^8.1",
         "horde/horde": "^6",
         "horde/auth": "^3",
-        "horde/core": "^3",
+        "horde/core": "^3.5",
         "horde/exception": "^3",
         "horde/injector": "^3",
         "horde/util": "^3",
